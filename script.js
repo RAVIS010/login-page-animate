@@ -1,4 +1,4 @@
-const loginBox = document.querySelector('.login-box');
+  const loginBox = document.querySelector('.login-box');
     const signupBox = document.querySelector('.signup-box');
     const showSignup = document.getElementById('showSignup');
     const showLogin = document.getElementById('showLogin');
@@ -25,11 +25,12 @@ const loginBox = document.querySelector('.login-box');
       }, 300);
     });
 
-    // Login Form
+    // Login Form Validation
     document.getElementById("loginForm").addEventListener("submit", function(e) {
       e.preventDefault();
       const username = document.getElementById("loginUsername").value.trim();
       const password = document.getElementById("loginPassword").value.trim();
+
       if (username === "codehal" && password === "12345") {
         alert("Login successful!");
       } else {
@@ -37,7 +38,7 @@ const loginBox = document.querySelector('.login-box');
       }
     });
 
-    // Signup Form
+    // Signup Form Validation
     document.getElementById("signupForm").addEventListener("submit", function(e) {
       e.preventDefault();
       const username = document.getElementById("signupUsername").value.trim();
@@ -52,8 +53,9 @@ const loginBox = document.querySelector('.login-box');
 
       if (username && email && password) {
         alert("Signup successful! You can now login.");
-        showLogin.click();
+        showLogin.click(); // Switch back to login
       } else {
         alert("Please fill all fields!");
       }
     });
+  
