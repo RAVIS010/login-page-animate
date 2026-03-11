@@ -29,7 +29,7 @@ body {
 
 @keyframes glow {
   0% { box-shadow: 0 0 10px #9f3eff; }
-  100% { box-shadow: 0 0 25px #ff52ff, 0 0 50px #c000ff; }
+  100% { box-shadow: 0 0 25px yellow, 0 0 50px #c000ff; }
 }
 
 .form-box {
